@@ -1,0 +1,28 @@
+GET http://localhost:3000/subscribers
+
+###
+
+GET http://localhost:3000/subscribers/67df2d44a5529a651d413b31
+
+###
+
+POST http://localhost:3000/subscribers
+Content-Type: application/json
+
+{
+    "name": "David Danquah",
+    "subscribedToChannel": "DC Soft"
+}
+
+###
+
+DELETE http://localhost:3000/subscribers/67df2d44a5529a651d413b31
+
+###
+
+PATCH http://localhost:3000/subscribers/67df2d44a5529a651d413b31
+Content-Type: application/json
+
+{
+    "name": "David K. S. Danquah"
+}
